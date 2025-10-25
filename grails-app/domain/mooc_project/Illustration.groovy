@@ -4,7 +4,7 @@ class Illustration {
 
     String filename
 
-    static belongsTo = [ad: SaleAd]
+    static belongsTo = [ad: Annonce]
 
     static constraints = {
         filename blank: false, nullable: false

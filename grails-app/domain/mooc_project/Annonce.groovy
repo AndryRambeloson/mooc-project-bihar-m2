@@ -2,7 +2,7 @@ package mooc_project
 
 import java.time.LocalDate
 
-class SaleAd {
+class Annonce {
 
     String  title
     String  description
