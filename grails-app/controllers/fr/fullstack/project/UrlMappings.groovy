@@ -1,4 +1,4 @@
-package mooc_project
+package fr.fullstack.project
 
 class UrlMappings {
 
@@ -8,6 +8,8 @@ class UrlMappings {
                 // apply constraints here
             }
         }
+        "/api/users" (resources: "user")
+        "/api/annonces" (resources: "annonce")
 
         "/"(view:"/index")
         "500"(view:'/error')

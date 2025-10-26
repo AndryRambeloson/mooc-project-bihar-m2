@@ -1,4 +1,4 @@
-package mooc_project
+package fr.fullstack.project
 
 import grails.validation.ValidationException
 import static org.springframework.http.HttpStatus.*

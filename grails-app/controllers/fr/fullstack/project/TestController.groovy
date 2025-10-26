@@ -1,4 +1,4 @@
-package mooc_project
+package fr.fullstack.project
 
 class TestController {
 

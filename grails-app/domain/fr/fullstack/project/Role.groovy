@@ -1,4 +1,4 @@
-package mooc_project
+package fr.fullstack.project
 
 import groovy.transform.EqualsAndHashCode
 import groovy.transform.ToString

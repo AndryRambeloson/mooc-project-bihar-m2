@@ -1,4 +1,4 @@
-package mooc_project
+package fr.fullstack.project
 
 import grails.plugin.springsecurity.annotation.Secured
 import grails.validation.ValidationException

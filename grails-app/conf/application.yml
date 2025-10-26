@@ -2,7 +2,7 @@
 grails:
     profile: web
     codegen:
-        defaultPackage: mooc_project
+        defaultPackage: fr.fullstack.project
     gorm:
         reactor:
             # Whether to translate GORM events into Reactor events
@@ -128,4 +128,4 @@ environments:
                 defaultTransactionIsolation: 2 # TRANSACTION_READ_COMMITTED
 
 server:
-    port: 8095
+    port: 8081

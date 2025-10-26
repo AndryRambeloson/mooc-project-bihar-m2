@@ -1,7 +1,10 @@
-package mooc_project
+package fr.fullstack.project
+
+import grails.rest.Resource
 
 import java.time.LocalDate
 
+@Resource
 class Annonce {
 
     String  title

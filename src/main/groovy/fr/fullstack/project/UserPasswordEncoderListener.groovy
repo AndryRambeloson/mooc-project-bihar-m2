@@ -1,4 +1,4 @@
-package mooc_project
+package fr.fullstack.project
 
 import grails.plugin.springsecurity.SpringSecurityService
 import org.grails.datastore.mapping.engine.event.AbstractPersistenceEvent

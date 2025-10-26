@@ -1,4 +1,4 @@
-package mooc_project
+package fr.fullstack.project
 
 import grails.boot.GrailsApp
 import grails.boot.config.GrailsAutoConfiguration

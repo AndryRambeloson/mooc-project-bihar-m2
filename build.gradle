@@ -12,7 +12,7 @@ buildscript {
 }
 
 version "0.1"
-group "mooc_project"
+group "fr.fullstack.project"
 
 apply plugin:"eclipse"
 apply plugin:"idea"
@@ -60,7 +60,10 @@ dependencies {
     testRuntime "org.seleniumhq.selenium:selenium-htmlunit-driver:2.47.1"
     testRuntime "net.sourceforge.htmlunit:htmlunit:2.18"
 
+//    Spring security CORE
     compile 'org.grails.plugins:spring-security-core:3.2.3'
+//    Spring security REST
+    compile "org.grails.plugins:spring-security-rest:2.0.0.RC1"
 }
 
 bootRun {
